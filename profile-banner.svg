@@ -1,29 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240">
   <title>Zarou, full-stack developer</title>
-  <defs>
-    <clipPath id="frame"><rect x="3" y="3" width="954" height="254" rx="10"/></clipPath>
-    <pattern id="tone" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="4" cy="4" r="1.9" fill="#1c1a1a" opacity=".28"/></pattern>
-  </defs>
-  <g clip-path="url(#frame)">
-    <rect width="960" height="260" fill="#f8f3ea"/>
-    <path d="M890 128L1735 109L1735 147zM907 142L1733 192L1730 224zM921 157L1725 267L1720 299zM910 170L1711 347L1704 377zM888 179L1687 433L1682 451zM864 180L1668 488L1656 517zM915 215L1640 554L1629 576zM883 214L1603 625L1595 639zM883 230L1567 683L1549 708zM892 249L1538 723L1516 753zM881 255L1496 777L1482 793zM845 238L1449 828L1437 840zM866 280L1396 878L1381 892zM852 286L1342 923L1316 942zM832 273L1300 953L1284 964zM806 258L1224 1000L1203 1012zM799 275L1139 1043L1127 1048zM807 314L1108 1056L1080 1067zM782 285L1028 1084L1012 1089zM773 288L974 1099L953 1104zM763 304L906 1113L879 1118zM751 294L847 1122L810 1125zM734 307L743 1128L713 1128zM724 311L688 1127L662 1125zM707 310L596 1118L574 1115zM705 285L563 1113L535 1108zM686 312L489 1097L466 1091zM668 308L393 1068L378 1062zM680 263L368 1058L346 1049zM669 263L311 1034L275 1016zM647 270L215 982L202 974zM619 290L158 945L146 936zM607 278L100 901L72 877zM627 238L46 852L22 829zM634 225L22 829L9 815zM619 225L-22 782L-40 759zM583 230L-88 697L-102 675zM606 207L-109 664L-129 632zM607 193L-148 598L-165 565zM551 205L-186 518L-190 507zM605 171L-209 459L-221 423zM538 175L-235 369L-239 353zM584 156L-246 324L-251 294zM562 150L-256 265L-258 248zM551 140L-261 212L-264 178zM598 123L-265 106L-264 80zM591 117L-263 72L-261 34zM599 104L-253 -26L-247 -63zM537 77L-238 -104L-229 -139zM579 75L-218 -176L-207 -208zM551 58L-206 -210L-195 -240zM587 59L-174 -288L-166 -305zM597 47L-134 -367L-120 -391zM603 40L-106 -414L-87 -441zM618 36L-60 -479L-45 -497zM580 -6L-34 -511L-8 -541zM596 -15L25 -576L51 -601zM639 20L62 -612L84 -631zM622 -24L128 -666L150 -683zM658 2L204 -719L226 -733zM648 -31L247 -745L261 -753zM664 -27L307 -776L332 -787zM671 -48L385 -809L405 -816zM682 -37L418 -820L437 -827zM699 -23L487 -841L518 -848zM708 -35L558 -856L588 -861zM716 -64L617 -865L651 -868zM737 -55L726 -872L764 -872zM750 -60L810 -869L823 -868zM761 -68L853 -865L885 -861zM760 -10L903 -858L918 -855zM769 -3L975 -843L989 -839zM785 -12L1054 -820L1090 -807zM804 -41L1107 -800L1124 -793zM827 -55L1173 -771L1195 -760zM833 -34L1240 -735L1266 -719zM815 14L1300 -697L1320 -683zM862 -31L1346 -664L1373 -642zM850 2L1396 -623L1424 -597zM863 6L1452 -569L1465 -556zM854 30L1502 -514L1511 -503zM874 33L1554 -445L1570 -422zM878 48L1604 -366L1611 -354zM856 66L1622 -333L1628 -322zM875 69L1654 -267L1659 -253zM915 72L1684 -187L1694 -155zM931 76L1697 -144L1706 -110zM908 98L1718 -57L1723 -26zM904 107L1726 -6L1729 17zM920 120L1733 68L1734 96z" fill="#1c1a1a"/>
-    <path d="M560 262V190l14 -9 10.5 7 17.5 -14 14 10 14 -5V262z" fill="#aaa19a" stroke="#1c1a1a" stroke-width="3" stroke-linejoin="round"/><path d="M569 204h10v12h-10z" fill="#1c1a1a"/><path d="M588 204h10v12h-10z" fill="#1c1a1a"/><path d="M607 204h10v12h-10z" fill="#1c1a1a"/><path d="M569 226h10v12h-10z" fill="#1c1a1a"/><path d="M588 226h10v12h-10z" fill="#1c1a1a"/><path d="M607 226h10v12h-10z" fill="#1c1a1a"/><path d="M835 262V164l12.4 -9 9.299999999999999 7 15.5 -14 12.4 10 12.4 -5V262z" fill="#aaa19a" stroke="#1c1a1a" stroke-width="3" stroke-linejoin="round"/><path d="M844 178h10v12h-10z" fill="#1c1a1a"/><path d="M863 178h10v12h-10z" fill="#1c1a1a"/><path d="M882 178h10v12h-10z" fill="#1c1a1a"/><path d="M844 200h10v12h-10z" fill="#1c1a1a"/><path d="M863 200h10v12h-10z" fill="#1c1a1a"/><path d="M882 200h10v12h-10z" fill="#1c1a1a"/><path d="M844 222h10v12h-10z" fill="#1c1a1a"/><path d="M863 222h10v12h-10z" fill="#1c1a1a"/><path d="M882 222h10v12h-10z" fill="#1c1a1a"/><path d="M844 244h10v12h-10z" fill="#1c1a1a"/><path d="M863 244h10v12h-10z" fill="#1c1a1a"/><path d="M882 244h10v12h-10z" fill="#1c1a1a"/><path d="M893 262V200l12.8 -9 9.6 7 16 -14 12.8 10 12.8 -5V262z" fill="#aaa19a" stroke="#1c1a1a" stroke-width="3" stroke-linejoin="round"/><path d="M902 214h10v12h-10z" fill="#1c1a1a"/><path d="M921 214h10v12h-10z" fill="#1c1a1a"/><path d="M940 214h10v12h-10z" fill="#1c1a1a"/><path d="M902 236h10v12h-10z" fill="#1c1a1a"/><path d="M921 236h10v12h-10z" fill="#1c1a1a"/><path d="M940 236h10v12h-10z" fill="#1c1a1a"/>
-    <path d="M917 128L869 145L908 174L855 179L879 217L825 207L822 239L781 221L768 267L735 231L705 252L690 218L649 237L646 206L595 215L616 179L555 176L599 146L568 128L605 111L560 81L622 80L590 38L646 50L645 13L688 33L704 -1L735 29L768 -9L781 34L829 8L820 53L875 42L851 79L897 84L865 111z" fill="#b8480f" stroke="#1c1a1a" stroke-width="5" stroke-linejoin="round"/>
-    <path d="M0 0H590L510 260H0z" fill="#1f3f73"/>
-    <path d="M400 0H590L510 260H320z" fill="url(#tone)"/>
-    <path d="M590 -5L510 265" stroke="#1c1a1a" stroke-width="16"/>
-    <path d="M602 -5L522 265" stroke="#b8480f" stroke-width="9"/>
+  <rect x=".5" y=".5" width="959" height="239" rx="12" fill="#0f172a" stroke="#334155"/>
+  <g font-family="Segoe UI, Helvetica, Arial, Liberation Sans, sans-serif">
+    <text x="52" y="112" font-size="68" font-weight="700" fill="#f8fafc">Zarou</text>
+    <rect x="54" y="134" width="56" height="4" rx="2" fill="#60a5fa"/>
+    <text x="53" y="181" font-size="32" fill="#cbd5e1">Full-stack developer</text>
+    <rect x="556" y="27" width="352" height="54" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="576" y="61" font-size="18" font-weight="600" fill="#60a5fa">Frontend</text>
+    <text x="676" y="61" font-size="18" fill="#cbd5e1">JavaScript, React</text>
+    <rect x="556" y="93" width="352" height="54" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="576" y="127" font-size="18" font-weight="600" fill="#60a5fa">Backend</text>
+    <text x="676" y="127" font-size="18" fill="#cbd5e1">PHP, Symfony, Laravel</text>
+    <rect x="556" y="159" width="352" height="54" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="576" y="193" font-size="18" font-weight="600" fill="#60a5fa">Tools</text>
+    <text x="676" y="193" font-size="18" fill="#cbd5e1">Git, GitHub, Postman</text>
   </g>
-  <g transform="rotate(-5 735 128)" stroke="#1c1a1a" stroke-width="5" stroke-linejoin="round">
-    <path d="M652 78h180v116H652z" fill="#1c1a1a"/>
-    <path d="M644 70h180v116H644z" fill="#f8f3ea"/>
-    <path d="M644 70h180v24H644z" fill="#1f3f73"/>
-    <g fill="none" stroke-width="11" stroke-linecap="round"><path d="M704 119l-23 21 23 21M764 119l23 21-23 21"/><path d="M745 114l-22 52" stroke="#b8480f"/></g>
-  </g>
-  <g fill="#f8f3ea" font-family="Impact, Haettenschweiler, 'Arial Narrow', Arial, sans-serif" font-weight="700">
-    <text x="44" y="62" font-size="27" fill="#ffb27a" textLength="86">ZAROU</text>
-    <text x="42" y="142" font-size="80" textLength="410" lengthAdjust="spacingAndGlyphs">FULL-STACK</text>
-    <text x="42" y="216" font-size="72" textLength="390" lengthAdjust="spacingAndGlyphs">DEVELOPER</text>
-  </g>
-  <rect x="3" y="3" width="954" height="254" rx="10" fill="none" stroke="#1c1a1a" stroke-width="6"/>
 </svg>
