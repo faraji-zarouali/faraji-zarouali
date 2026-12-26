@@ -1,21 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 230" width="265" height="230">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 240" width="265" height="240">
   <title>Stock Management</title>
   <defs>
-    <linearGradient id="bg" x2="1" y2="1">
-      <stop stop-color="#10162d"/><stop offset="1" stop-color="#12364a"/>
-    </linearGradient>
+    <clipPath id="frame"><rect x="2" y="2" width="261" height="236" rx="8"/></clipPath>
+    <pattern id="tone" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="4" cy="4" r="1.7" fill="#fff" opacity=".28"/></pattern>
   </defs>
-  <rect x="1" y="1" width="263" height="228" rx="14" fill="url(#bg)" stroke="#28566a" stroke-width="2"/>
-  <g transform="translate(20 20)" fill="none" stroke="#60f3cc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 2l14 7v15l-14 7-14-7V9zM2 9l14 7 14-7M16 16v15"/></g>
-  <path d="M231 41l10-10m-8 0h8v8" fill="none" stroke="#bce7ed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <g font-family="Segoe UI, Helvetica, Arial, Liberation Sans, sans-serif">
-    <text x="20" y="84" font-size="19" font-weight="700" fill="#f7faff">Stock Management</text>
-    <g font-size="14" fill="#bce7ed">
-      <text x="20" y="110">Track quantities and prices,</text>
-      <text x="20" y="130">organize items by category,</text>
-      <text x="20" y="150">and see which supplier</text>
-      <text x="20" y="170">provides each product.</text>
-    </g>
-    <text x="20" y="206" font-size="13" font-weight="700" fill="#60f3cc">PHP · Symfony</text>
+  <g clip-path="url(#frame)">
+    <rect width="265" height="240" fill="#f8f3ea"/>
+    <path d="M0 0h265v52L0 70z" fill="#b8480f"/>
+    <path d="M120 0h145v52l-175 12z" fill="url(#tone)"/>
+    <path d="M0 70l265-18" stroke="#1c1a1a" stroke-width="4"/>
   </g>
+  <g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(18 16)"><path d="M16 2l14 7v15l-14 7-14-7V9zM2 9l14 7 14-7M16 16v15"/></g>
+    <path d="M231 34l10-10m-8 0h8v8"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, Liberation Sans, sans-serif" fill="#1c1a1a">
+    <text x="18" y="98" font-size="19" font-weight="700">Stock Management</text>
+    <g font-size="14">
+      <text x="18" y="123">Track quantities and prices,</text>
+      <text x="18" y="143">organize items by category,</text>
+      <text x="18" y="163">and see which supplier</text>
+      <text x="18" y="183">provides each product.</text>
+    </g>
+    <text x="18" y="217" font-size="13" font-weight="700" fill="#b8480f">PHP · Symfony</text>
+  </g>
+  <rect x="2" y="2" width="261" height="236" rx="8" fill="none" stroke="#1c1a1a" stroke-width="4"/>
 </svg>
