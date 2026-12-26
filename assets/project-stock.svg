@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 230" width="265" height="230">
+  <title>Stock Management</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#10162d"/><stop offset="1" stop-color="#12364a"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="263" height="228" rx="14" fill="url(#bg)" stroke="#28566a" stroke-width="2"/>
+  <g transform="translate(20 20)" fill="none" stroke="#60f3cc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 2l14 7v15l-14 7-14-7V9zM2 9l14 7 14-7M16 16v15"/></g>
+  <path d="M231 41l10-10m-8 0h8v8" fill="none" stroke="#bce7ed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Segoe UI, Helvetica, Arial, Liberation Sans, sans-serif">
+    <text x="20" y="84" font-size="19" font-weight="700" fill="#f7faff">Stock Management</text>
+    <g font-size="14" fill="#bce7ed">
+      <text x="20" y="110">Track quantities and prices,</text>
+      <text x="20" y="130">organize items by category,</text>
+      <text x="20" y="150">and see which supplier</text>
+      <text x="20" y="170">provides each product.</text>
+    </g>
+    <text x="20" y="206" font-size="13" font-weight="700" fill="#60f3cc">PHP · Symfony</text>
+  </g>
+</svg>
