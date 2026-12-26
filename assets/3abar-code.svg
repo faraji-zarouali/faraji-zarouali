@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="268" viewBox="0 0 256 268">
+  <title>3abar</title>
+  <rect x="3" y="5" width="250" height="258" rx="14" fill="#101723" stroke="#344056"/>
+  <path fill="#0a101a" d="M4 42H252V127H4Z"/>
+  <path d="M4 42H252M4 127H252" stroke="#2c3849"/>
+  <g font-family="Consolas, Liberation Mono, monospace" font-size="14">
+    <text x="17" y="29" fill="#c6a4ff" font-weight="bold">&lt;/&gt;</text>
+    <text x="53" y="29" fill="#e9eff9">Post.php</text>
+    <path d="M222 30l12-12m-10 0h10v10" stroke="#c6a4ff" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <g fill="#778ba6" font-size="12">
+      <text x="18" y="66">1</text><text x="18" y="89">2</text><text x="18" y="112">3</text>
+    </g>
+    <path d="M42 74V94" stroke="#334359"/>
+    <g fill="#e9eff9">
+      <text x="38" y="66"><tspan fill="#88c9ff">$user</tspan>-&gt;<tspan fill="#ffda81">publish</tspan>(</text>
+      <text x="58" y="89" fill="#88c9ff">$post</text>
+      <text x="38" y="112">);</text>
+    </g>
+  </g>
+  <g font-family="Arial, Liberation Sans, sans-serif" fill="#c3d0e2" font-size="15">
+    <text x="18" y="158" font-size="20" font-weight="bold" fill="#f5f8ff">3abar</text>
+    <text x="18" y="184">Personalize your profile and</text>
+    <text x="18" y="205">share posts with others.</text>
+    <circle cx="23" cy="237" r="4" fill="#c6a4ff"/>
+    <text x="35" y="242" font-size="14" font-weight="bold" fill="#c6a4ff">PHP · Laravel</text>
+  </g>
+</svg>
