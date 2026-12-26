@@ -1,22 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="246" viewBox="0 -5 256 246">
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="272" viewBox="0 0 256 272">
   <title>Patient Management</title>
   <defs>
-    <radialGradient id="glow" r="55%">
-      <stop stop-color="#74e4db" stop-opacity=".22"/><stop offset="1" stop-color="#74e4db" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="cover" x2=".85" y2="1">
+      <stop stop-color="#8af2d8"/><stop offset="1" stop-color="#2299b0"/>
+    </linearGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M0 18V0H18" stroke="white" opacity=".34" fill="none"/>
+    </pattern>
+    <clipPath id="card"><rect x="3" y="5" width="250" height="262" rx="16"/></clipPath>
   </defs>
-  <rect x="1" y="1" width="254" height="234" rx="15" fill="#12132b" stroke="#363653"/>
-  <ellipse cx="128" cy="55" rx="114" ry="55" fill="url(#glow)"/>
-  <g fill="none" stroke="#74e4db" stroke-linecap="round" stroke-linejoin="round">
-    <ellipse cx="128" cy="55" rx="82" ry="19" transform="rotate(-12 128 55)" opacity=".5"/>
-    <path d="M223 33l13-13m-11 0h11v11" stroke-width="2"/>
-    <path d="M57 35h8m-4-4v8m131 32h10m-5-5v10"/>
-    <path transform="translate(128 55)" d="M-10-20H-22V25H22V-20H10M-10-25H10V-15H-10ZM-10 5H10M0-5V15" fill="#1b1937" stroke-width="2.5"/>
+  <g clip-path="url(#card)">
+    <rect width="256" height="272" fill="#15152f"/>
+    <rect width="256" height="124" fill="url(#cover)"/>
+    <rect width="256" height="124" fill="url(#grid)"/>
+    <rect x="49" y="31" width="158" height="91" rx="10" fill="#23113e" opacity=".24"/>
+    <rect x="49" y="25" width="158" height="91" rx="10" fill="#20203e" stroke="#ffffff" stroke-opacity=".6"/>
+    <path stroke="#50516c" d="M49 43h158"/>
+    <path stroke="#8af2d8" stroke-width="4" stroke-linecap="round" d="M61 34h0m8 0h0m8 0h0"/>
+    <circle cx="85" cy="72" r="22" fill="#304463"/>
+    <circle cx="85" cy="66" r="8" fill="#81edda"/>
+    <path fill="#81edda" d="M71 86Q85 63 99 86Q85 100 71 86"/>
+    <path stroke="#d7eafa" stroke-width="6" stroke-linecap="round" d="M120 61h40"/>
+    <path stroke="#626985" stroke-width="5" stroke-linecap="round" d="M120 75h31m-31 12h21"/>
+    <circle cx="186" cy="81" r="26" fill="#27b6a5"/>
+    <path stroke="white" stroke-width="8" d="M173 81h26m-13-13v26"/>
+    <path fill="white" d="M30 59l2 7 7 2-7 2-2 7-2-7-7-2 7-2zm194 29 1 5 5 1-5 1-1 5-1-5-5-1 5-1z"/>
+    <path d="M224 33l12-12m-10 0h10v10" stroke="#15152f" stroke-width="2" fill="none" stroke-linecap="round"/>
   </g>
-  <g font-family="Arial, Liberation Sans, sans-serif" fill="#dedced" font-size="15">
-    <text x="18" y="124" fill="#fffaf5" font-size="20" font-weight="bold">Patient Management</text>
-    <text x="18" y="152">Add or edit records right in</text>
-    <text x="18" y="173">the French patient list.</text>
-    <text x="18" y="213" fill="#74e4db" font-size="14" font-weight="bold">PHP · Smarty · Bootstrap</text>
+  <g font-family="Arial, Liberation Sans, sans-serif" fill="#dedcef" font-size="15">
+    <text x="19" y="156" font-size="20" font-weight="bold" fill="#fffaf3">Patient Management</text>
+    <text x="19" y="183">Add or edit patient records</text>
+    <text x="19" y="204">directly from the list.</text>
+    <path stroke="#343452" d="M19 221H237"/>
+    <text x="19" y="247" font-size="14" font-weight="bold" fill="#8af2d8">PHP · Smarty · Bootstrap</text>
   </g>
 </svg>

@@ -1,22 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="246" viewBox="0 -5 256 246">
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="272" viewBox="0 0 256 272">
   <title>Stock Management</title>
   <defs>
-    <radialGradient id="glow" r="55%">
-      <stop stop-color="#ffac88" stop-opacity=".22"/><stop offset="1" stop-color="#ffac88" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="cover" x2=".85" y2="1">
+      <stop stop-color="#ffbe87"/><stop offset="1" stop-color="#ef646e"/>
+    </linearGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M0 18V0H18" stroke="white" opacity=".34" fill="none"/>
+    </pattern>
+    <clipPath id="card"><rect x="3" y="5" width="250" height="262" rx="16"/></clipPath>
   </defs>
-  <rect x="1" y="1" width="254" height="234" rx="15" fill="#12132b" stroke="#363653"/>
-  <ellipse cx="128" cy="55" rx="114" ry="55" fill="url(#glow)"/>
-  <g fill="none" stroke="#ffac88" stroke-linecap="round" stroke-linejoin="round">
-    <ellipse cx="128" cy="55" rx="82" ry="19" transform="rotate(-12 128 55)" opacity=".5"/>
-    <path d="M223 33l13-13m-11 0h11v11" stroke-width="2"/>
-    <path d="M57 35h8m-4-4v8m131 32h10m-5-5v10"/>
-    <path transform="translate(128 55)" d="M0-26 26-13V13L0 26-26 13V-13ZM-26-13 0 0 26-13M0 0V26M-13-19.5 13-6.5V3" fill="#1b1937" stroke-width="2.5"/>
+  <g clip-path="url(#card)">
+    <rect width="256" height="272" fill="#15152f"/>
+    <rect width="256" height="124" fill="url(#cover)"/>
+    <rect width="256" height="124" fill="url(#grid)"/>
+    <rect x="49" y="31" width="158" height="91" rx="10" fill="#23113e" opacity=".24"/>
+    <rect x="49" y="25" width="158" height="91" rx="10" fill="#20203e" stroke="#ffffff" stroke-opacity=".6"/>
+    <path stroke="#50516c" d="M49 43h158"/>
+    <path stroke="#ffbe87" stroke-width="4" stroke-linecap="round" d="M61 34h0m8 0h0m8 0h0"/>
+    <path fill="#ff9466" d="M67 99V77h12v22zm21 0V61h12v38zm21 0V70h12v29zm21 0V52h12v47zm21 0V45h12v54z"/>
+    <path stroke="#737997" d="M63 102h127"/>
+    <g transform="translate(189 78)">
+      <path fill="#ffce94" d="M0-27 26-14 0 0-26-14Z"/>
+      <path fill="#ff9349" d="M-26-14 0 0V29L-26 15Z"/>
+      <path fill="#d96137" d="M26-14 0 0V29L26 15Z"/>
+      <path fill="#fff1cc" d="m-16-19 6-3 26 13v11l-6 3V-5Z"/>
+    </g>
+    <path fill="white" d="M30 59l2 7 7 2-7 2-2 7-2-7-7-2 7-2zm194 29 1 5 5 1-5 1-1 5-1-5-5-1 5-1z"/>
+    <path d="M224 33l12-12m-10 0h10v10" stroke="#15152f" stroke-width="2" fill="none" stroke-linecap="round"/>
   </g>
-  <g font-family="Arial, Liberation Sans, sans-serif" fill="#dedced" font-size="15">
-    <text x="18" y="124" fill="#fffaf5" font-size="20" font-weight="bold">Stock Management</text>
-    <text x="18" y="152">Track stock levels, prices</text>
-    <text x="18" y="173">and suppliers by product.</text>
-    <text x="18" y="213" fill="#ffac88" font-size="14" font-weight="bold">PHP · Symfony</text>
+  <g font-family="Arial, Liberation Sans, sans-serif" fill="#dedcef" font-size="15">
+    <text x="19" y="156" font-size="20" font-weight="bold" fill="#fffaf3">Stock Management</text>
+    <text x="19" y="183">Track prices, stock levels</text>
+    <text x="19" y="204">and suppliers by product.</text>
+    <path stroke="#343452" d="M19 221H237"/>
+    <text x="19" y="247" font-size="14" font-weight="bold" fill="#ffbe87">PHP · Symfony</text>
   </g>
 </svg>
