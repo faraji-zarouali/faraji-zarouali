@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="./profile-banner.svg" width="100%" alt="Zarou · Full-stack developer">
+  <img src="./coastal-banner.svg" width="100%" alt="Zarou · Full-stack developer">
 </h1>
 
 I build web apps with **PHP and JavaScript**. I care about accessible interfaces and small details that save people time, like letting someone edit a patient record without losing their place in the list.
@@ -9,9 +9,9 @@ I build web apps with **PHP and JavaScript**. I care about accessible interfaces
 ## Selected projects
 
 <p align="center">
-  <a href="https://github.com/faraji-zarouali/Stock-management"><img src="./assets/project-stock.svg" width="256" alt="Stock Management — Track prices, quantities and suppliers by product. PHP and Symfony."></a>
-  <a href="https://github.com/faraji-zarouali/Patient-management"><img src="./assets/project-patient.svg" width="256" alt="Patient Management — Add and edit records from a French-language patient list. PHP, Smarty and Bootstrap."></a>
-  <a href="https://github.com/faraji-zarouali/social-network-3abar"><img src="./assets/project-3abar.svg" width="256" alt="3abar — Share posts and customize profiles. Laravel policies control who can edit or delete posts. PHP and Laravel."></a>
+  <a href="https://github.com/faraji-zarouali/Stock-management"><img src="./assets/stock-dashboard.svg" width="256" alt="Stock Management — Track prices, quantities and suppliers by product. PHP and Symfony."></a>
+  <a href="https://github.com/faraji-zarouali/Patient-management"><img src="./assets/patient-record.svg" width="256" alt="Patient Management — Add and edit records from a French-language patient list. PHP, Smarty and Bootstrap."></a>
+  <a href="https://github.com/faraji-zarouali/social-network-3abar"><img src="./assets/3abar-social.svg" width="256" alt="3abar — Share posts and customize profiles. Laravel policies control who can edit or delete posts. PHP and Laravel."></a>
 </p>
 
 ### Smaller builds
