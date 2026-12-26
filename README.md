@@ -1,24 +1,35 @@
-<h1>Hi... I'm Zarou <a href="#"><a/><img src="https://user-images.githubusercontent.com/72663882/171687151-bb31c996-c9d2-49c8-b593-734946893b23.gif" alt="waving hand gif" aria-hidden="true" width="40" /></h1> 
+![Zarou, full-stack developer](./profile-banner.svg)
 
-A **Full Stack Developer**  and an advocate for building **responsive**, **accessible** and **inclusive** digital products and experiences for the web. 
-- Open to project collaborations
-- You can reach me through: <a href="mailto:	faraji.zarouali.101@gmail.com">Email</a> | <a href="https://www.linkedin.com/in/faraji-zarouali-019932196/">
- <img  alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="30" align="center" /></a>
+# Hi, I'm Zarou 👋
 
-<!-- ### My Recent Projects
+I build web apps with **PHP and JavaScript**. I like making everyday tasks, like checking stock or updating a patient record, easier to do on any screen. I care about accessibility and responsive design.
 
- 1. [stock management system](https://vet-management.vercel.app/)
- 2.  -->
+I'm open to collaborating on web projects. [Email me](mailto:faraji.zarouali.101@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/faraji-zarouali-019932196/).
 
-### **Languages and Tools:**  
-[![My Skills](https://skills.thijs.gg/icons?i=html,css,bootstrap,php,symfony,laravel,js,react,vite,git,github,vscode,postman,stackoverflow&perline=13)](#)
+## Featured projects
 
-### Github Stats ⚡
+### [Stock Management](https://github.com/faraji-zarouali/Stock-management) · PHP, Symfony
 
- [![Zarou's github stats](https://github-readme-stats.vercel.app/api/?username=faraji-zarouali&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515)](#)
- 
- [![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=faraji-zarouali&theme=dark)](#)
+Track product quantities and prices, organize items by category, and see which supplier provides each product.
 
-<p align="center">
-     <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=timeGradient&fontAlignY=62&reversal=false&section=footer"/>
-</p>
+### [Patient Management](https://github.com/faraji-zarouali/Patient-management) · PHP, Smarty, Bootstrap
+
+Add and edit patient records without leaving the patient list. The interface is in French.
+
+### [3abar](https://github.com/faraji-zarouali/social-network-3abar) · PHP, Laravel
+
+Members can personalize their profiles, upload avatars, and publish posts. Laravel authorization policies control who can edit or delete each post.
+
+## Technologies I use
+
+| Area | Technologies |
+| --- | --- |
+| Frontend | HTML, CSS, JavaScript, React, Bootstrap, Vite |
+| Backend | PHP, Symfony, Laravel, Smarty |
+| Python | Streamlit |
+| Tools | Git, GitHub, Postman, VS Code |
+
+## Smaller projects
+
+- [Weather App](https://github.com/faraji-zarouali/WeatherApp) reads JSON from the OpenWeather API and displays current conditions with PHP.
+- [Streamlit Calculator](https://github.com/faraji-zarouali/calculate-pythonPooStramlit) uses Python classes to handle four basic arithmetic operations.
