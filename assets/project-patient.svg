@@ -1,18 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 226" width="265" height="226">
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="246" viewBox="0 -5 256 246">
   <title>Patient Management</title>
-  <rect x=".5" y=".5" width="264" height="225" rx="10" fill="#0f172a" stroke="#334155"/>
-  <g fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-    <g transform="translate(20 20) scale(.85)"><rect x="4" y="5" width="24" height="26" rx="4"/><path d="M11 5V2h10v3M16 12v12M10 18h12"/></g>
-    <path d="M233 36l9-9m-7 0h7v7" stroke="#94a3b8" stroke-width="2"/>
+  <defs>
+    <radialGradient id="glow" r="55%">
+      <stop stop-color="#74e4db" stop-opacity=".22"/><stop offset="1" stop-color="#74e4db" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="254" height="234" rx="15" fill="#12132b" stroke="#363653"/>
+  <ellipse cx="128" cy="55" rx="114" ry="55" fill="url(#glow)"/>
+  <g fill="none" stroke="#74e4db" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="128" cy="55" rx="82" ry="19" transform="rotate(-12 128 55)" opacity=".5"/>
+    <path d="M223 33l13-13m-11 0h11v11" stroke-width="2"/>
+    <path d="M57 35h8m-4-4v8m131 32h10m-5-5v10"/>
+    <path transform="translate(128 55)" d="M-10-20H-22V25H22V-20H10M-10-25H10V-15H-10ZM-10 5H10M0-5V15" fill="#1b1937" stroke-width="2.5"/>
   </g>
-  <g font-family="Segoe UI, Helvetica, Arial, Liberation Sans, sans-serif" fill="#cbd5e1">
-    <text x="20" y="80" font-size="18" font-weight="600" fill="#f8fafc">Patient Management</text>
-    <g font-size="14">
-      <text x="20" y="106">Add and edit patient records</text>
-      <text x="20" y="126">without leaving the patient</text>
-      <text x="20" y="146">list. The interface is in</text>
-      <text x="20" y="166">French.</text>
-    </g>
-    <text x="20" y="203" font-size="13" font-weight="600" fill="#60a5fa">PHP · Smarty · Bootstrap</text>
+  <g font-family="Arial, Liberation Sans, sans-serif" fill="#dedced" font-size="15">
+    <text x="18" y="124" fill="#fffaf5" font-size="20" font-weight="bold">Patient Management</text>
+    <text x="18" y="152">Add or edit records right in</text>
+    <text x="18" y="173">the French patient list.</text>
+    <text x="18" y="213" fill="#74e4db" font-size="14" font-weight="bold">PHP · Smarty · Bootstrap</text>
   </g>
 </svg>

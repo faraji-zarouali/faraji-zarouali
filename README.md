@@ -1,64 +1,26 @@
-<p align="center">
-  <img src="./profile-banner.svg" alt="Zarou, full-stack developer" width="100%">
-</p>
+<h1 align="center">
+  <img src="./profile-banner.svg" width="100%" alt="Zarou · Full-stack developer">
+</h1>
 
-<h1 align="center">Hi, I'm Zarou, a full-stack developer</h1>
+I build web apps with **PHP and JavaScript**. I care about accessible interfaces and small details that save people time, like letting someone edit a patient record without losing their place in the list.
 
-<p align="center">
-  I build web apps with <b>PHP and JavaScript</b>, from the database logic to the screens people use.
-</p>
+**Open to collaborating on web projects** &nbsp; · &nbsp; [Email me](mailto:faraji.zarouali.101@gmail.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/faraji-zarouali-019932196/)
 
-<p align="center">
-  <a href="mailto:faraji.zarouali.101@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email_me-1d4ed8?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/faraji-zarouali-019932196/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect_on_LinkedIn-1e293b?style=for-the-badge"></a>
-</p>
-
-<p align="center"><sub>Open to collaborating on web projects</sub></p>
-
-## About me
-
-- **What I build:** apps that make everyday tasks easier, like checking stock, updating a patient record, or sharing a post.
-- **Backend:** PHP with Symfony and Laravel, including data management and access rules that control who can edit what.
-- **Frontend:** responsive interfaces with JavaScript, React, and Bootstrap that work on any screen.
-- **Also:** object-oriented Python with Streamlit, and connecting apps to external APIs.
-- **What I care about:** accessibility, responsive design, and keeping common actions quick.
-
-## Featured projects
+## Selected projects
 
 <p align="center">
-  <a href="https://github.com/faraji-zarouali/Stock-management"><img src="./assets/project-stock.svg" width="265" alt="Stock Management: track product quantities and prices, organize items by category, and see which supplier provides each product. Built with PHP and Symfony."></a>
-  <a href="https://github.com/faraji-zarouali/Patient-management"><img src="./assets/project-patient.svg" width="265" alt="Patient Management: add and edit patient records without leaving the patient list. The interface is in French. Built with PHP, Smarty, and Bootstrap."></a>
-  <a href="https://github.com/faraji-zarouali/social-network-3abar"><img src="./assets/project-3abar.svg" width="265" alt="3abar: a social network with custom profiles, avatars, and posts. Laravel authorization policies control who can edit or delete each post. Built with PHP and Laravel."></a>
+  <a href="https://github.com/faraji-zarouali/Stock-management"><img src="./assets/project-stock.svg" width="256" alt="Stock Management — Track prices, quantities and suppliers by product. PHP and Symfony."></a>
+  <a href="https://github.com/faraji-zarouali/Patient-management"><img src="./assets/project-patient.svg" width="256" alt="Patient Management — Add and edit records from a French-language patient list. PHP, Smarty and Bootstrap."></a>
+  <a href="https://github.com/faraji-zarouali/social-network-3abar"><img src="./assets/project-3abar.svg" width="256" alt="3abar — Share posts and customize profiles. Laravel policies control who can edit or delete posts. PHP and Laravel."></a>
 </p>
 
-**Smaller projects**
+### Smaller builds
 
-- [Weather App](https://github.com/faraji-zarouali/WeatherApp) reads JSON from the OpenWeather API and displays current conditions with PHP.
-- [Streamlit Calculator](https://github.com/faraji-zarouali/calculate-pythonPooStramlit) uses Python classes to handle four basic arithmetic operations.
+- [Weather App](https://github.com/faraji-zarouali/WeatherApp) displays current conditions using PHP and the OpenWeather API.
+- [Streamlit Calculator](https://github.com/faraji-zarouali/calculate-pythonPooStramlit) uses Python classes for the four basic arithmetic operations.
 
-## Technologies I use
+## My toolkit
 
-**Frontend**
-
-<img alt="HTML" src="https://img.shields.io/badge/HTML-1e293b?style=flat-square&logo=html5&logoColor=white">
-<img alt="CSS" src="https://img.shields.io/badge/CSS-1e293b?style=flat-square&logo=css&logoColor=white">
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1e293b?style=flat-square&logo=javascript&logoColor=white">
-<img alt="React" src="https://img.shields.io/badge/React-1e293b?style=flat-square&logo=react&logoColor=white">
-<img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-1e293b?style=flat-square&logo=bootstrap&logoColor=white">
-<img alt="Vite" src="https://img.shields.io/badge/Vite-1e293b?style=flat-square&logo=vite&logoColor=white">
-
-**Backend**
-
-<img alt="PHP" src="https://img.shields.io/badge/PHP-1e293b?style=flat-square&logo=php&logoColor=white">
-<img alt="Symfony" src="https://img.shields.io/badge/Symfony-1e293b?style=flat-square&logo=symfony&logoColor=white">
-<img alt="Laravel" src="https://img.shields.io/badge/Laravel-1e293b?style=flat-square&logo=laravel&logoColor=white">
-<img alt="Smarty" src="https://img.shields.io/badge/Smarty-1e293b?style=flat-square">
-<img alt="Python" src="https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=white">
-<img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-1e293b?style=flat-square&logo=streamlit&logoColor=white">
-
-**Tools**
-
-<img alt="Git" src="https://img.shields.io/badge/Git-1e293b?style=flat-square&logo=git&logoColor=white">
-<img alt="GitHub" src="https://img.shields.io/badge/GitHub-1e293b?style=flat-square&logo=github&logoColor=white">
-<img alt="Postman" src="https://img.shields.io/badge/Postman-1e293b?style=flat-square&logo=postman&logoColor=white">
-<img alt="VS Code" src="https://img.shields.io/badge/VS_Code-1e293b?style=flat-square">
+**Frontend** &nbsp; `JavaScript` `React` `HTML` `CSS` `Bootstrap` `Vite`<br>
+**Backend** &nbsp; `PHP` `Symfony` `Laravel` `Smarty` `Python` `Streamlit`<br>
+**Tools** &nbsp; `Git` `GitHub` `Postman` `VS Code`
